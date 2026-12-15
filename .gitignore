@@ -1,0 +1,16 @@
+/node_modules/
+/.next/
+/out/
+/dist/
+/build/
+.DS_Store
+*.pem
+*.log
+.env
+.env*.local
+.vercel/
+*.tsbuildinfo
+.idea/
+.sites-runtime/
+/.openai-preview/
+next-env.d.ts
